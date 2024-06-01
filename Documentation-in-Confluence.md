@@ -1,0 +1,1 @@
+All documentation will be in the Aegis software's [Confluence](https://doowan-stats.atlassian.net/wiki/spaces/SD/overview).
